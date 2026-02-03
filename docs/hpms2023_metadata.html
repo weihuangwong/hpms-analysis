@@ -1,0 +1,523 @@
+<html>
+    <head>
+        <META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+        <title>BETA - Highway Performance Monitoring System 2023</title>
+        <style type="text/css">
+EM { font-style: normal; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10pt; font-weight: bold; color: #333333 } 
+.allLinks { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10pt; color: #3399CC; text-decoration: none} 
+A.allLinks:hover { color: #FFCC00; text-decoration: underline } 
+.formText { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8pt; color: #000000} 
+.selectText { font-family: "Courier New", Courier, mono; font-size: 9pt; color: #000000} 
+.headerLinks { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8pt; color: #72C7F1; text-decoration: none; font-weight: bold }
+A.headerLinks:link { color: #72C7F1 } 
+A.headerLinks:visited { color: #72C7F1 } 
+A.headerLinks:hover { color: #FFCC00; text-decoration: underline } 
+div.allLinks { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10pt; color: #FFFFFF; text-decoration: none} 
+.gateTitle { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 14pt; font-weight: bold; color: #CC3333} 
+.gateTitleText { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 9pt; font-weight: bold; color: #999999} 
+.gateIntro { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 9pt; font-weight: bold; color: #000000}
+.boxTitle { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 9pt; font-weight: bold; color: #006699} 
+.explorerTitle { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12pt; font-weight: bold; color: #CC3333}
+.explorerText { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10pt; line-height: 14pt; color: #333333} 
+.explorerList { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10pt; line-height: 12pt; color: #333333} 
+.detailsTitle { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 9pt; font-weight: bold; color: #333333} 
+.detailsText { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 9pt; color: #333333}
+.boxText { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 9pt; color: #000000}
+.subText { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8pt; color: #000000} 
+A.boxText:link { color: #000000 } A.boxText:visited { color: #000000 } 
+A.boxText:hover { color: #000000; text-decoration: underline } 
+A:link { color: #006699; text-decoration: none } 
+A:visited { color: #006699; text-decoration: none } 
+A:hover { color: #339933; text-decoration: underline } 
+.footerLinks { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8pt; color: #666666; text-decoration: none} 
+A.footerLinks:link { color: #666666; } 
+A.footerLinks:visited { color: #666666 } 
+A.footerLinks:hover { color: #000000; text-decoration: underline } 
+.mainTitle { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 13pt; font-weight: bold; color: #CC3333} 
+.mainGreyTitle { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 13pt; color: #A0A0A0} 
+.smallTitle { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12pt; color: #999999; font-weight: bold} 
+.sectionTitle { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11pt; font-weight: bold; color: #006699} 
+.headTitle { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11pt; color: #333333; font-weight: bold}
+.toolbarTitle { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 14pt; color: #333333;}
+.bodyText { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10pt; line-height: 16pt; color: #333333}
+.bodyTitle { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10pt; font-weight: bold; color: #333333}
+LI { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10pt; line-height: 14pt; color: #333333}
+.homeBottomLinks { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8pt; color: #000000; text-decoration: none ; font-weight: bold } 
+A.homeBottomLinks:link { color: #000000 } 
+A.homeBottomLinks:visited { color: #000000 } 
+A.homeBottomLinks:hover { color: #FF6600; text-decoration: underline }
+.homepageText { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8pt; line-height: 19pt; color: #000000; } 
+.homeTitle { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 9pt; font-weight: bold; color: #CC3333} 
+.homeBold { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8pt; font-weight: bold; color: #000000; } 
+.homeLinkBold { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8pt; font-weight: bold; color: #006699} 
+A.homeLinkBold:link { color: #006699 } 
+A.homeLinkBold:visited { color: #006699 } 
+A.homeLinkBold:hover { color: #006699; text-decoration: underline } 
+.homeLink { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8pt; color: #006699} 
+A.homeLink:link { color: #006699 }
+A.homeLink:visited { color: #006699 } 
+A.homeLink:hover { color: #006699; text-decoration: underline }
+</style>
+    </head>
+    <body class="bodyText">
+        <h1 class="toolbarTitle">BETA - Highway Performance Monitoring System 2023</h1>
+        <hr>
+        <dl>
+            <dt>
+                <em>Identification Information: </em>
+            </dt>
+            <dd>
+                <dl>
+                    <dt>
+                        <em>Citation: </em>
+                    </dt>
+                    <dd>
+                        <dl>
+                            <dt>
+                                <em>Citation Information: </em>
+                            </dt>
+                            <dd>
+                                <dl>
+                                    <dt>
+                                        <em>Title: </em>BETA - Highway Performance Monitoring System 2023
+                                    </dt>
+                                    <dt>
+                                        <em>Geospatial Data Presentation Form: </em>vector digital data
+                                    </dt>
+                                    <dt>
+                                        <em>Larger Work Citation: </em>
+                                    </dt>
+                                    <dd>
+                                        <dl>
+                                            <dt>
+                                                <em>Citation Information: </em>
+                                            </dt>
+                                            <dd>
+                                                <dl>
+                                                    <dt>
+                                                        <em>Publication Date: </em>20250202
+                                                    </dt>
+                                                    <dt>
+                                                        <em>Title: </em>National Transportation Atlas Database
+                                                    </dt>
+                                                </dl>
+                                            </dd>
+                                        </dl>
+                                    </dd>
+                                </dl>
+                            </dd>
+                        </dl>
+                    </dd>
+                    <dt>
+                        <em>Description: </em>
+                    </dt>
+                    <dd>
+                        <dl>
+                            <dt>
+                                <em>Abstract: </em>The BETA release of the  Highway Performance Monitoring System (HPMS) 2023 dataset was created using the most current data as of August 17, 2024 by the Federal Highway Administration (FHWA) and is part of the U.S. Department of Transportation (USDOT)/Bureau of Transportation Statistics (BTS) National Transportation Atlas Database (NTAD). The data represents a snapshot of extent, usage, condition, and performance as of December 31, 2023. This file geodatabase download provides HPMS data for each state as an individual feature class. It consists of the All Road Network of Linear Referenced Data (ARNOLD) geometry and the Section Data which is the attribution. ARNOLD and Sections are linked though linear referencing and are part of the HPMS data program. These data are analytical for the purpose of supporting transportation programs, funding and policy decisions at a national level. Operational applications such as navigation and routing may take advantage of HPMS with the understanding that it represents the average and not &ldquo;real-time&rdquo; of the system. The Highway Performance Monitoring System Field Manual contains a detailed description of each data element including coding instructions and attribute definitions. The Field Manual is available at: https://doi.org/10.21949/1519108.
+                            </dt>
+                            <dt>
+                                <em>Purpose: </em>The HPMS2023 dataset is currently in its BETA release. The preliminary publication provides data that reflects the extent, condition, performance, use, and operating characteristics of the nation's highways. It supports and informs highway planning, policy making, and decision making at the national, state, and local levels. HPMS is updated annually.
+                            </dt>
+                        </dl>
+                    </dd>
+                    <dt>
+                        <em>Time Period of Content: </em>
+                    </dt>
+                    <dd>
+                        <dl>
+                            <dt>
+                                <em>Time Period Information: </em>
+                            </dt>
+                            <dd>
+                                <dl>
+                                    <dt>
+                                        <em>Single Date/Time: </em>
+                                    </dt>
+                                    <dd>
+                                        <dl>
+                                            <dt>
+                                                <em>Calendar Date: </em>20240817
+                                            </dt>
+                                        </dl>
+                                    </dd>
+                                </dl>
+                            </dd>
+                            <dt>
+                                <em>Currentness Reference: </em>Unknown
+                            </dt>
+                        </dl>
+                    </dd>
+                    <dt>
+                        <em>Status: </em>
+                    </dt>
+                    <dd>
+                        <dl>
+                            <dt>
+                                <em>Progress: </em>In work
+                            </dt>
+                            <dt>
+                                <em>Maintenance and Update Frequency: </em>Annually
+                            </dt>
+                        </dl>
+                    </dd>
+                    <dt>
+                        <em>Spatial Domain: </em>
+                    </dt>
+                    <dd>
+                        <dl>
+                            <dt>
+                                <em>Bounding Coordinates: </em>
+                            </dt>
+                            <dd>
+                                <dl>
+                                    <dt>
+                                        <em>West Bounding Coordinate: </em>-171.5
+                                    </dt>
+                                    <dt>
+                                        <em>East Bounding Coordinate: </em>-67.0
+                                    </dt>
+                                    <dt>
+                                        <em>North Bounding Coordinate: </em>71.5
+                                    </dt>
+                                    <dt>
+                                        <em>South Bounding Coordinate: </em>18.5
+                                    </dt>
+                                </dl>
+                            </dd>
+                        </dl>
+                    </dd>
+                    <dt>
+                        <em>Keywords: </em>
+                    </dt>
+                    <dd>
+                        <dl>
+                            <dt>
+                                <em>Theme: </em>
+                            </dt>
+                            <dd>
+                                <dl>
+                                    <dt>
+                                        <em>Theme Keyword Thesaurus: </em>ISO 19115 Topic Category
+                                    </dt>
+                                    <dt>
+                                        <em>Theme Keyword: </em>transportation
+                                    </dt>
+                                </dl>
+                            </dd>
+                            <dt>
+                                <em>Theme: </em>
+                            </dt>
+                            <dd>
+                                <dl>
+                                    <dt>
+                                        <em>Theme Keyword Thesaurus: </em>None
+                                    </dt>
+                                    <dt>
+                                        <em>Theme Keyword: </em>NTAD
+                                    </dt>
+                                    <dt>
+                                        <em>Theme Keyword: </em>National Transportation Atlas Database
+                                    </dt>
+                                    <dt>
+                                        <em>Theme Keyword: </em>Transportation
+                                    </dt>
+                                    <dt>
+                                        <em>Theme Keyword: </em>Atlas
+                                    </dt>
+                                    <dt>
+                                        <em>Theme Keyword: </em>Database
+                                    </dt>
+                                    <dt>
+                                        <em>Theme Keyword: </em>vector
+                                    </dt>
+                                    <dt>
+                                        <em>Theme Keyword: </em>line
+                                    </dt>
+                                    <dt>
+                                        <em>Theme Keyword: </em>linear Roads
+                                    </dt>
+                                    <dt>
+                                        <em>Theme Keyword: </em>HPMS
+                                    </dt>
+                                    <dt>
+                                        <em>Theme Keyword: </em>Monitoring
+                                    </dt>
+                                    <dt>
+                                        <em>Theme Keyword: </em>System
+                                    </dt>
+                                    <dt>
+                                        <em>Theme Keyword: </em>Performance
+                                    </dt>
+                                    <dt>
+                                        <em>Theme Keyword: </em>Highway
+                                    </dt>
+                                    <dt>
+                                        <em>Theme Keyword: </em>Inventory
+                                    </dt>
+                                    <dt>
+                                        <em>Theme Keyword: </em>Condition
+                                    </dt>
+                                    <dt>
+                                        <em>Theme Keyword: </em>beta
+                                    </dt>
+                                </dl>
+                            </dd>
+                            <dt>
+                                <em>Place: </em>
+                            </dt>
+                            <dd>
+                                <dl>
+                                    <dt>
+                                        <em>Place Keyword Thesaurus: </em>None
+                                    </dt>
+                                    <dt>
+                                        <em>Place Keyword: </em>USA
+                                    </dt>
+                                    <dt>
+                                        <em>Place Keyword: </em>National
+                                    </dt>
+                                </dl>
+                            </dd>
+                        </dl>
+                    </dd>
+                    <dt>
+                        <em>Access Constraints: </em>None
+                    </dt>
+                    <dt>
+                        <em>Use Constraints: </em>This NTAD dataset is a work of the United States government as defined in 17 U.S.C. &sect; 101 and as such are not protected by any U.S. copyrights.&nbsp;This work is available for unrestricted public use.
+                    </dt>
+                    <dt>
+                        <em>Point of Contact: </em>
+                    </dt>
+                    <dd>
+                        <dl>
+                            <dt>
+                                <em>Contact Information: </em>
+                            </dt>
+                            <dd>
+                                <dl>
+                                    <dt>
+                                        <em>Contact Organization Primary: </em>
+                                    </dt>
+                                    <dd>
+                                        <dl>
+                                            <dt>
+                                                <em>Contact Organization: </em>Federal Highway Administration (FHWA)
+                                            </dt>
+                                            <dt>
+                                                <em>Contact Person: </em>Tom Roff
+                                            </dt>
+                                        </dl>
+                                    </dd>
+                                    <dt>
+                                        <em>Contact Position: </em>Transportation Specialist
+                                    </dt>
+                                    <dt>
+                                        <em>Contact Address: </em>
+                                    </dt>
+                                    <dd>
+                                        <dl>
+                                            <dt>
+                                                <em>Address Type: </em>mailing and physical
+                                            </dt>
+                                            <dt>
+                                                <em>Address: </em>1200 New Jersey Ave. SE
+                                            </dt>
+                                            <dt>
+                                                <em>City: </em>Washington
+                                            </dt>
+                                            <dt>
+                                                <em>State or Province: </em>DC
+                                            </dt>
+                                            <dt>
+                                                <em>Postal Code: </em>20590
+                                            </dt>
+                                            <dt>
+                                                <em>Country: </em>United States
+                                            </dt>
+                                        </dl>
+                                    </dd>
+                                    <dt>
+                                        <em>Contact Voice Telephone: </em>202-366-5035
+                                    </dt>
+                                    <dt>
+                                        <em>Contact Electronic Mail Address: </em><a href="mailto:thomas.roff@dot.gov">thomas.roff@dot.gov</a>
+                                    </dt>
+                                </dl>
+                            </dd>
+                        </dl>
+                    </dd>
+                    <dt>
+                        <em>Data Set Credit: </em>Acknowledgment of the Federal Highway Administration (FHWA), and the Bureau of Transportation Statistics (BTS) [distributor].
+                    </dt>
+                    <dt>
+                        <em>Native Data Set Environment: </em>Version 6.2 (Build 9200) ; Esri ArcGIS 10.8.1.14362
+                    </dt>
+                </dl>
+            </dd>
+        </dl>
+        <dl>
+            <dt>
+                <em>Data Quality Information: </em>
+            </dt>
+            <dd>
+                <dl>
+                    <dt>
+                        <em>Completeness Report: </em>Data set is considered complete for the information presented, as described in the abstract. Users are advised to read the rest of the metadata record carefully for additional details.
+                    </dt>
+                    <dt>
+                        <em>Lineage: </em>
+                    </dt>
+                    <dd>
+                        <dl>
+                            <dt>
+                                <em>Process Step: </em>
+                            </dt>
+                            <dd>
+                                <dl>
+                                    <dt>
+                                        <em>Process Description: </em>
+                                        <pre>FHWA receives processes, analyzes, disseminates and uses information provided by the States through HPMS. The data States provide though HPMS are considered their data, not FHWA's. The quality and integrity of these data rest with the States and are dependent on their processes and procedures used to collect and create the basic data inputs.  Subsequent errors that are detected will be passed back to the State DOT for investigation and if confirmed, will be corrected in the following HPMS cycle. FHWA headquarters provides an overall coordination role in the HPMS process. The information portrayed in the Highway Statistics tables represent the official calculations for national Extent, Condition and performance data and are compiled by enterprise database methodologies. Reporting standards are set out in the HPMS Field Manual and reporting software has been developed and provided to the States via the User Profile and Access Control System (UPACS). Technical assistance, guidance and training are regularly provided to Division Offices and the States, and data are reviewed against prior year reports, normative trends and other States to identify possible improvement areas.</pre>
+                                    </dt>
+                                </dl>
+                            </dd>
+                        </dl>
+                    </dd>
+                </dl>
+            </dd>
+        </dl>
+        <dl>
+            <dt>
+                <em>Spatial Data Organization Information: </em>
+            </dt>
+            <dd>
+                <dl>
+                    <dt>
+                        <em>Point and Vector Object Information: </em>
+                    </dt>
+                    <dd>
+                        <dl>
+                            <dt>
+                                <em>SDTS Terms Description: </em>
+                            </dt>
+                            <dd>
+                                <dl>
+                                    <dt>
+                                        <em>SDTS Point and Vector Object Type: </em>Circular arc, three point center
+                                    </dt>
+                                </dl>
+                            </dd>
+                        </dl>
+                    </dd>
+                </dl>
+            </dd>
+        </dl>
+        <dl>
+            <dt>
+                <em>Entity and Attribute Information: </em>
+            </dt>
+            <dd>
+                <dl>
+                    <dt>
+                        <em>Overview Description: </em>
+                    </dt>
+                    <dd>
+                        <dl>
+                            <dt>
+                                <em>Entity and Attribute Overview: </em>
+                                <pre>The data represents a snapshot of extent, usage, condition, and performance as of December 31, 2023. This file geodatabase download provides HPMS data for each state as an individual feature class. It consists of the All Road Network of Linear Referenced Data (ARNOLD) geometry and the Section Data which is the attribution. ARNOLD and Sections are linked though linear referencing and are part of the HPMS data program. These data are analytical for the purpose of supporting transportation programs, funding and policy decisions at a national level. Operational applications such as navigation and routing may take advantage of HPMS with the understanding that it represents the average and not &ldquo;real-time&rdquo; of the system. The Highway Performance Monitoring System Field Manual contains a detailed description of each data element including coding instructions and attribute definitions. The Field Manual is available at: https://doi.org/10.21949/1519108.</pre>
+                            </dt>
+                            <dt>
+                                <em>Entity and Attribute Detail Citation: </em>https://doi.org/10.21949/1519108
+                            </dt>
+                        </dl>
+                    </dd>
+                </dl>
+            </dd>
+        </dl>
+        <dl>
+            <dt>
+                <em>Metadata Reference Information: </em>
+            </dt>
+            <dd>
+                <dl>
+                    <dt>
+                        <em>Metadata Date: </em>20250205
+                    </dt>
+                    <dt>
+                        <em>Metadata Contact: </em>
+                    </dt>
+                    <dd>
+                        <dl>
+                            <dt>
+                                <em>Contact Information: </em>
+                            </dt>
+                            <dd>
+                                <dl>
+                                    <dt>
+                                        <em>Contact Organization Primary: </em>
+                                    </dt>
+                                    <dd>
+                                        <dl>
+                                            <dt>
+                                                <em>Contact Organization: </em>Federal Highway Administration (FHWA)
+                                            </dt>
+                                            <dt>
+                                                <em>Contact Person: </em>Tom Roff
+                                            </dt>
+                                        </dl>
+                                    </dd>
+                                    <dt>
+                                        <em>Contact Position: </em>Transportation Specialist
+                                    </dt>
+                                    <dt>
+                                        <em>Contact Address: </em>
+                                    </dt>
+                                    <dd>
+                                        <dl>
+                                            <dt>
+                                                <em>Address Type: </em>mailing and physical
+                                            </dt>
+                                            <dt>
+                                                <em>Address: </em>1200 New Jersey Ave. SE
+                                            </dt>
+                                            <dt>
+                                                <em>City: </em>Washington
+                                            </dt>
+                                            <dt>
+                                                <em>State or Province: </em>DC
+                                            </dt>
+                                            <dt>
+                                                <em>Postal Code: </em>20590
+                                            </dt>
+                                            <dt>
+                                                <em>Country: </em>United States
+                                            </dt>
+                                        </dl>
+                                    </dd>
+                                    <dt>
+                                        <em>Contact Voice Telephone: </em>202-366-5035
+                                    </dt>
+                                    <dt>
+                                        <em>Contact Electronic Mail Address: </em><a href="mailto:thomas.roff@dot.gov">thomas.roff@dot.gov</a>
+                                    </dt>
+                                </dl>
+                            </dd>
+                        </dl>
+                    </dd>
+                    <dt>
+                        <em>Metadata Standard Name: </em>FGDC Content Standard for Digital Geospatial Metadata
+                    </dt>
+                    <dt>
+                        <em>Metadata Standard Version: </em>FGDC-STD-001-1998
+                    </dt>
+                    <dt>
+                        <em>Metadata Time Convention: </em>local time
+                    </dt>
+                </dl>
+            </dd>
+        </dl>
+    </body>
+</html>
