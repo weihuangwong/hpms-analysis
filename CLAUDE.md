@@ -14,6 +14,15 @@ Claude should keep a log of its interaction with user and the actions it underto
 
 ## Data Structure
 
+### National Parquet (preferred for attribute analysis)
+
+- Location: `output/hpms_national.parquet`
+- Size: ~603 MB, 17,449,932 rows, 110 columns
+- Contents: All 52 feature classes combined with canonical field names (ETL applied in Feb 2026)
+- **Use this for any analysis that doesn't require geometry.** Only go back to the GDB for spatial/geometry work.
+- Key columns: `STATE_ID` (int), `ROUTE_ID` (str), `BEGIN_POINT` (float, miles), `END_POINT` (float, miles), `F_SYSTEM` (float — compare with `== 1.0`, not `== 1`)
+- Schema documented in `output/hpms_national_schema.json`; ETL config in `code/etl_config.py`
+
 ### HPMS Geodatabase
 
 - Location: `data/HPMS2023.gdb/`
@@ -47,3 +56,13 @@ The HPMS geodatabase is an ESRI File Geodatabase format. To work with this data:
    - `.atx`: Attribute index
    - `.horizon`: Spatial extent metadata
    - `.gdbindexes`: Index metadata
+
+## Known Data Quality Issues
+
+These were identified during QA/QC and should be kept in mind for downstream analyses:
+
+- **Missouri — coarse section reporting**: Interstate routes in MO have extremely long sections (up to 293 miles per section, sometimes just 1–3 sections per entire route). Affects fine-grained analyses like pavement condition aggregation. See `output/long_sections_flagged.csv`.
+- **Mississippi — shared RouteIDs for divided highways**: MS uses the same RouteID for both directions of divided interstates, with each direction's sections covering identical `BEGIN_POINT`–`END_POINT` ranges. This produces apparent milepoint overlap that is a reporting convention, not a data error.
+- **Kentucky I-275 duplicate RouteIDs**: Routes `059-I-0275-000` and `059-I-0275-010` appear to be the same physical route under two RouteIDs.
+- **Other states with sections ≥ 50 miles** (among interstate-eligible routes): TX, CO, NJ, MN, AL — see `output/long_sections_flagged.csv` for full list.
+- **F_SYSTEM stored as float64** in the parquet: use `== 1.0` not `== 1` for comparisons.
