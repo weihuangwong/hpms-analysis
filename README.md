@@ -14,7 +14,7 @@ The HPMS is an annual dataset published by FHWA containing road network attribut
 
 You'll need the HPMS 2023 geodatabase:
 
-1. Download `HPMS2023.gdb.zip` from the FHWA website
+1. Download `HPMS2023.gdb.zip` from the BTS website (https://geodata.bts.gov/datasets/483bd180fe814872b82a66dbf65e25f0/about)
 2. Extract to `data/HPMS2023.gdb/`
 
 The geodatabase is approximately 4.35 GB compressed and 12 GB uncompressed.
